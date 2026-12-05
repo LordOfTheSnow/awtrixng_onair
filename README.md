@@ -31,7 +31,7 @@ In the gradient and Rainbow border animations, the glow shows the inner ring's c
 
 ## Install
 
-**From the AWTRIX Hub**: not published yet.
+**From the AWTRIX Hub** (easiest): open [On Air on the AWTRIX Hub](https://awtrix.de/script/mEjuKmonp9Mj) and install it on your clock from there.
 
 **From this repo**, with the upload script (needs `bash`, `curl` and `python3`):
 
