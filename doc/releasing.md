@@ -21,7 +21,7 @@ The version lives in two places, which must match:
 5. Create the GitHub release with that version's changelog section as notes:
 
    ```sh
-   awk '/^## \[X.Y.Z\]/{f=1;next} /^## \[/{f=0} f' CHANGELOG.md > /tmp/notes.md
+   awk '/^## \[X.Y.Z\]/{f=1;next} /^## \[/{f=0} /^\[/{f=0} f' CHANGELOG.md > /tmp/notes.md
    gh release create vX.Y.Z --title "X.Y.Z" --notes-file /tmp/notes.md onair.be
    ```
 
